@@ -3,7 +3,7 @@
 <p align="center">
   <a href="#">Linked In</a> - 
   <a href="https://muathu-tokyo-dev.github.io/personal-portfolio">Porfolio</a> - 
-  <a href="#">Contact</a>
+  <a href="https://muathu-tokyo-dev.github.io/personal-portfolio/contact.html">Contact</a>
 </p>
 
 ---

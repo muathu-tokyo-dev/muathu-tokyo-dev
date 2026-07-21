@@ -28,7 +28,6 @@
 </p>
 <p>📦 <b>Backend: 
   <img src="https://img.shields.io/badge/Node.js-6DA55F?logo=node.js&logoColor=white">
-  <img src="https://img.shields.io/badge/Next.js-black?logo=next.js&logoColor=white">
   <img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?logo=mongodb&logoColor=white">
   <img src="https://img.shields.io/badge/Postgres-%23316192.svg?logo=postgresql&logoColor=white">
 </p><br>
@@ -38,7 +37,7 @@
   <a href="#"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff"></a>  
   <a href="https://www.youtube.com/@Huylordyt"><img src="https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white"></a>  
   <a href="#"><img src="https://img.shields.io/badge/Discord-%235865F2.svg?&logo=discord&logoColor=white"></a>  
-  <a href="#"><img src="https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white"></a>  
+  <a href="https://github.com/muathu-tokyo-dev"><img src="https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white"></a>  
 </p><br><br>
   
 <hr>  

@@ -33,7 +33,6 @@
 </p><br>
 
 <p align="center">
-  <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=muathu-tokyo-dev&theme=tokyonight" alt="GitHub Streak" /></a>  <br><br>
   <a href="#"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff"></a>  
   <a href="https://www.youtube.com/@Huylordyt"><img src="https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white"></a>  
   <a href="#"><img src="https://img.shields.io/badge/Discord-%235865F2.svg?&logo=discord&logoColor=white"></a>  

@@ -1,7 +1,7 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=28&duration=1800&pause=99999&color=F9F002&center=true&vCenter=true&repeat=false&width=600&height=60&lines=ALEX+DINH" alt="ALEX DINH" />
   <br />
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=11&duration=2600&pause=900&color=05D9E8&center=true&vCenter=true&width=600&height=28&lines=Full-stack+Developer;Computer+Scientist;Learning+AI+%2F+ML+%F0%9F%8D%82" alt="Full-stack Developer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=11&duration=2600&pause=900&color=05D9E8&center=true&vCenter=true&width=600&height=28&lines=Software+Developer+Intern;Security-minded+Builder;Looking+for+an+internship+%F0%9F%8D%82" alt="Software Developer Intern" />
 </p>
 
 <p align="center">
@@ -9,24 +9,27 @@
 </p>
 
 <p align="center">
-  <a href="https://muathu-tokyo-dev.github.io/personal-portfolio"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=11&duration=1&pause=99999&color=0D0221&background=FF2A6D&center=true&vCenter=true&repeat=false&width=190&height=36&lines=%E2%96%B6+PORTFOLIO" alt="Portfolio" /></a>
-  <a href="https://muathu-tokyo-dev.github.io/personal-portfolio/contact.html"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=11&duration=1&pause=99999&color=0D0221&background=05D9E8&center=true&vCenter=true&repeat=false&width=170&height=36&lines=%E2%96%B6+CONTACT" alt="Contact" /></a>
-  <a href="https://www.youtube.com/@Huylordyt"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=11&duration=1&pause=99999&color=0D0221&background=F9F002&center=true&vCenter=true&repeat=false&width=170&height=36&lines=%E2%96%B6+YOUTUBE" alt="YouTube" /></a>
+  <a href="https://muathu-tokyo-dev.github.io/portfolio/"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=11&duration=1&pause=99999&color=0D0221&background=FF2A6D&center=true&vCenter=true&repeat=false&width=190&height=36&lines=%E2%96%B6+PORTFOLIO" alt="Portfolio" /></a>
+  <a href="https://muathu-tokyo-dev.github.io/portfolio/assets/Alex_Resume.pdf"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=11&duration=1&pause=99999&color=0D0221&background=F9F002&center=true&vCenter=true&repeat=false&width=150&height=36&lines=%E2%AC%87+CV" alt="Resume" /></a>
+  <a href="https://muathu-tokyo-dev.github.io/portfolio/#contact"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=11&duration=1&pause=99999&color=0D0221&background=05D9E8&center=true&vCenter=true&repeat=false&width=170&height=36&lines=%E2%96%B6+CONTACT" alt="Contact" /></a>
+  <a href="https://www.youtube.com/@Huylordyt"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=11&duration=1&pause=99999&color=0D0221&background=7B2FF7&center=true&vCenter=true&repeat=false&width=170&height=36&lines=%E2%96%B6+YOUTUBE" alt="YouTube" /></a>
 </p>
 
 ```
-CLASS : Full-stack Code Knight     HP ██████████░░ coffee
-QUEST : build apps people use      XP █████░░░░░░░ AI / ML
+CLASS : Software Developer Intern     HP ██████████░░ coffee
+GUILD : CS @ IUH, Ho Chi Minh City    XP ██████░░░░░░ HTB / THM
 ```
+
+Third-year CS student who likes shipping useful apps end to end, and practises offensive security on Hack The Box and TryHackMe, so I write code with the attacker's view in mind.
 
 ### 🎒 Inventory
 
-<img src="https://skillicons.dev/icons?i=c,cpp,py,java,js,ts,html,css,react,nodejs,mongodb,postgres,git,docker&theme=dark&perline=14" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=c,cpp,py,java,js,ts,html,css,react,nodejs,postgres,mongodb,supabase,git,docker,linux&theme=dark&perline=16" alt="Tech stack" />
 
 ### 📜 Quests
 
-- ★★★ **[personal-portfolio](https://github.com/muathu-tokyo-dev/personal-portfolio)**: my home base on the web, built with HTML, CSS and JS. [▶ Visit](https://muathu-tokyo-dev.github.io/personal-portfolio)
-- ★★★★★ **[Giai Điệu](https://github.com/muathu-tokyo-dev/giai-dieu)**: an ad-free music player PWA. The Ad Dragon has been defeated 🐉. [▶ Play](https://muathu-tokyo-dev.github.io/giai-dieu/)
+- ★★★★★ **[Giai Điệu](https://github.com/muathu-tokyo-dev/giai-dieu)**: an ad-free music player PWA with offline play, synced lyrics and cross-device sync. The Ad Dragon has been defeated 🐉. [▶ Play](https://muathu-tokyo-dev.github.io/giai-dieu/)
+- ★★★★ **[ALEX.EXE](https://github.com/muathu-tokyo-dev/portfolio)**: my retro pixel portfolio, bilingual EN/VI, with an interactive terminal and an arcade tic-tac-toe. No frameworks, no build step. [▶ Enter](https://muathu-tokyo-dev.github.io/portfolio/)
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=11&duration=2500&pause=1200&color=FF2A6D&center=true&vCenter=true&width=600&height=28&lines=%F0%9F%94%A5+SAVE+POINT+REACHED+%F0%9F%94%A5;Leave+a+%E2%AD%90+to+gain+%2B10+XP!" alt="SAVE POINT" />

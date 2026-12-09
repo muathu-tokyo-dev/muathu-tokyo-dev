@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=28&duration=1800&pause=99999&color=F9F002&center=true&vCenter=true&repeat=false&width=600&height=60&lines=ALEX+DINH+QUEST" alt="ALEX DINH QUEST" />
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=28&duration=1800&pause=99999&color=F9F002&center=true&vCenter=true&repeat=false&width=600&height=60&lines=ALEX+DINH+QUEST" alt="ALEX DINH" />
   <br />
   <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=11&duration=2600&pause=900&color=05D9E8&center=true&vCenter=true&width=600&height=28&lines=Full-stack+Developer;Computer+Scientist;Learning+AI+%2F+ML+%F0%9F%8D%82" alt="Full-stack Developer" />
 </p>

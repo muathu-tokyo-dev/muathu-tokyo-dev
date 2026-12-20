@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://muathu-tokyo-dev.github.io/portfolio/"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=11&duration=1&pause=99999&color=0D0221&background=FF2A6D&center=true&vCenter=true&repeat=false&width=190&height=36&lines=%E2%96%B6+PORTFOLIO" alt="Portfolio" /></a>
-  <a href="https://muathu-tokyo-dev.github.io/portfolio/assets/Alex_Resume.pdf"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=11&duration=1&pause=99999&color=0D0221&background=F9F002&center=true&vCenter=true&repeat=false&width=150&height=36&lines=%E2%96%B6+RÉSUMÉ" alt="Resume" /></a>
+  <a href="https://muathu-tokyo-dev.github.io/portfolio/assets/Alex_Resume.pdf"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=11&duration=1&pause=99999&color=0D0221&background=F9F002&center=true&vCenter=true&repeat=false&width=150&height=36&lines=%E2%96%B6+RESUME" alt="Resume" /></a>
   <a href="https://muathu-tokyo-dev.github.io/portfolio/#contact"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=11&duration=1&pause=99999&color=0D0221&background=05D9E8&center=true&vCenter=true&repeat=false&width=170&height=36&lines=%E2%96%B6+CONTACT" alt="Contact" /></a>
   <a href="https://www.youtube.com/@Huylordyt"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=11&duration=1&pause=99999&color=0D0221&background=7B2FF7&center=true&vCenter=true&repeat=false&width=170&height=36&lines=%E2%96%B6+YOUTUBE" alt="YouTube" /></a>
 </p>
